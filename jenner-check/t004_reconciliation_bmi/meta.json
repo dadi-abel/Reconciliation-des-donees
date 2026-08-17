@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_reconciliation_bmi",
+  "source_file": "IWRS_RECONCILIATION_AB15003.sas",
+  "source_blob_sha": "9a1cd44654a4750aa29be61e5021d46053acbf5f",
+  "source_commit": "98373e83105a3464c48dcafcd6376ad52468583d",
+  "notes": "BMI reconciliation block (script lines 237-261): TRANWRD + COMMA5. comma-decimal parse (distinct technique from the WEIGHT block's SCAN + NLNUM10.2), then the same tolerance-check CASE pattern. Mocked NEWDATA's relevant columns with 4 rows covering match, mismatch, and missing-CRF-value cases; logic unmodified."
+}

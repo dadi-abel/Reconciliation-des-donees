@@ -1,0 +1,29 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA NEWDATA
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote NEWDATA (4 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table TAB_BMI created.
+NOTE: PROC SQL statement used.
+NOTE: DATA TAB_BMI_C
+
+
+NOTE: Read 4 rows from TAB_BMI.
+NOTE: Wrote TAB_BMI_C (4 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table TAB_BMI_1 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=TAB_BMI_1
+
+NOTE: PROC PRINT completed: 4 observations printed, 7 variables

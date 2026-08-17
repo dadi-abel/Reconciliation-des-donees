@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-17T08:00:00Z",
+  "_captured_run_id": "r_6e2c0063b543449992c44946f6c3c261",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table TAB_WEIGHT created.",
+    "NOTE: Table TAB_WEIGHT1 created.",
+    "NOTE: PROC PRINT completed: 4 observations printed, 7 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
