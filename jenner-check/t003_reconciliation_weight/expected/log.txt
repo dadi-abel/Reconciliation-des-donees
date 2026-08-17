@@ -1,0 +1,29 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA NEWDATA
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote NEWDATA (4 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table TAB_WEIGHT created.
+NOTE: PROC SQL statement used.
+NOTE: DATA TAB_WEIGHT_C
+
+
+NOTE: Read 4 rows from TAB_WEIGHT.
+NOTE: Wrote TAB_WEIGHT_C (4 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table TAB_WEIGHT1 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=TAB_WEIGHT1
+
+NOTE: PROC PRINT completed: 4 observations printed, 7 variables

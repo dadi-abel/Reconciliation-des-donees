@@ -1,0 +1,25 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA IFC_SRC
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote IFC_SRC (4 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA IFC
+
+
+NOTE: Read 4 rows from IFC_SRC.
+NOTE: Wrote IFC (4 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table IFC1 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=IFC1
+
+NOTE: PROC PRINT completed: 4 observations printed, 5 variables

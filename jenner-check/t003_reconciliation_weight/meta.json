@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_reconciliation_weight",
+  "source_file": "IWRS_RECONCILIATION_AB15003.sas",
+  "source_blob_sha": "9a1cd44654a4750aa29be61e5021d46053acbf5f",
+  "source_commit": "98373e83105a3464c48dcafcd6376ad52468583d",
+  "notes": "WEIGHT reconciliation block (script lines 139-164): SCAN + NLNUM10.2 comma-decimal parse, then a COHERENT/INCOHERENT/blank PROC SQL CASE tolerance check. Mocked NEWDATA's relevant columns (Country_name/Visit/Center_number/Patient_number/Findings_name/Findings_value/WEIGHT) with 4 rows covering match, mismatch, and missing-CRF-value cases; logic unmodified."
+}

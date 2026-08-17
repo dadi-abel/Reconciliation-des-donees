@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-17T08:00:00Z",
+  "_captured_run_id": "r_809947d1a62a4a9fb27e8bff43b0cafb",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table TAB_BMI created.",
+    "NOTE: Table TAB_BMI_1 created.",
+    "NOTE: PROC PRINT completed: 4 observations printed, 7 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

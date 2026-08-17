@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-17T08:00:00Z",
+  "_captured_run_id": "r_07527353ef1c4372b1099df753b25f85",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote IWRS (10 rows, 6 columns).",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: PROC PRINT completed: 10 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
